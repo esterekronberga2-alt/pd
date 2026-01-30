@@ -1,0 +1,105 @@
+body {font-family: Arial, sans-serif; 
+          line-height: 1.6; 
+          margin: 0; 
+          padding: 0; 
+          background-color: #f4f4f4; 
+          color: #f9e6ff; 
+          } 
+          header { 
+          background-color: #f1e1f8; 
+          color: rgb(145, 73, 73); 
+          text-align: center; 
+          padding: 1rem; 
+          } 
+          h2 { 
+          color: #882850; 
+          text-align: center; 
+          } 
+          nav { 
+          background-color: #6a6a8a; 
+          padding: 1rem; 
+          display: flex; 
+          justify-content: center; 
+          } 
+   .saturs { 
+width: 80%; 
+margin: auto; 
+overflow: hidden; 
+padding: 20px; 
+} 
+.produkti { 
+display: flex; 
+flex-wrap: wrap; 
+justify-content: space-between; 
+} 
+.produkts { 
+background-color: rgb(219, 193, 213); 
+border: 1px solid #ddd; 
+padding: 15px; 
+margin-bottom: 20px; 
+width: 30%; 
+text-align: center; 
+} 
+img { 
+max-width: 100%; 
+height: 200px; 
+} 
+footer { 
+background-color: #866b6b; 
+color: rgb(134, 106, 106); 
+text-align: center; 
+padding: 1rem; 
+position: fixed; 
+bottom: 0; 
+width: 100%; 
+}
+nav { 
+          background-color: #fce1fc; 
+          padding: 1rem; 
+          display: flex; 
+          justify-content: center; 
+          } 
+          nav a { 
+          color: rgb(227, 212, 233); 
+          text-decoration: none; 
+          padding: 0.5rem 1rem; 
+        }  
+        nav { 
+        background-color: #e9d9e6; 
+        padding: 1rem; 
+        display: flex; 
+        justify-content: center; 
+        } 
+       
+         .saturs { 
+                    width: 80%; 
+                    margin: auto; 
+                    overflow: hidden; 
+                    padding: 20px; 
+                    } 
+                    .produkti { 
+                    display: flex; 
+                    flex-wrap: wrap; 
+                    justify-content: space-between; 
+                    } 
+                    .produkts { 
+                    background-color: rgb(199, 168, 193); 
+                    border: 1px solid #ddd; 
+                    padding: 15px; 
+                    margin-bottom: 20px; 
+                    width: 30%; 
+                    text-align: center; 
+                    } 
+                    img { 
+                    max-width: 100%; 
+                    height: 200px; 
+                    } 
+                    footer { 
+                    background-color: #fff1f9; 
+                    color: rgb(26, 20, 20); 
+                    text-align: center; 
+                    padding: 1rem; 
+                    position: fixed; 
+                    bottom: 0; 
+                    width: 100%; 
+                    }    
